@@ -260,11 +260,11 @@ if __name__ == "__main__":
     
     hdl_toplevel = "tt_um_fabulous_boat_26"
     
-    tiles_path = Path(proj_path / ".." / "ip" / "fabulous-tiles")
+    tiles_path = Path(proj_path / "../ip/fabulous-tiles")
     primitives_path = Path(tiles_path) / "primitives"
     tile_library_path = Path(tiles_path) / "tiles" / tile_library
     
-    extra_tiles_path = Path(proj_path / ".." / "ip" / "extra-tiles")
+    extra_tiles_path = Path(proj_path / "../ip/extra-tiles")
     extra_primitives_path = Path(extra_tiles_path) / "primitives"
     extra_tile_library_path = Path(extra_tiles_path) / "tiles" / tile_library
     
@@ -274,6 +274,9 @@ if __name__ == "__main__":
     
     # SRAM
     sources.append(Path(pdk_root) / pdk / "libs.ref/gf180mcu_ocd_ip_sram/verilog/gf180mcu_ocd_ip_sram__sram256x8m8wm1.v")
+    
+    # Logo
+    sources.append(proj_path / "../ip/gf180mcu_leo_ip__boat_credits/vh/gf180mcu_leo_ip__boat_credits.vh")
     
     # RTL
     if not gl:
@@ -317,9 +320,9 @@ if __name__ == "__main__":
     # Gate-level
     else:
         # SCL models
-        sources.append(Path(pdk_root) / pdk / "libs.ref" / scl / "verilog" / f"{scl}.v")
+        sources.append(Path(pdk_root) / pdk / "libs.ref" / scl / f"verilog/{scl}.v")
         if scl != "gf180mcu_as_sc_mcu7t3v3":
-            sources.append(Path(pdk_root) / pdk / "libs.ref" / scl / "verilog" / f"primitives.v")
+            sources.append(Path(pdk_root) / pdk / "libs.ref" / scl / "verilog/primitives.v")
 
         # We use the unpowered netlist
         sources.append(proj_path / f"../macro/nl/{hdl_toplevel}.nl.v")
