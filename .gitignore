@@ -16,6 +16,7 @@ runs/
 
 # KLayout
 backups/
+*.lyrdb
 
 # Python
 *.egg-info/

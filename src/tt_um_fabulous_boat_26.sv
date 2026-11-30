@@ -480,5 +480,8 @@ module tt_um_fabulous_boat_26 (
 	    .D (fabric_sys_reset ? sram_config_data : sram3_d),
 	    .Q (sram3_q)
     );
+    
+    (* keep *) gf180mcu_leo_ip__boat_credits credits_0 ();
+    (* keep *) gf180mcu_leo_ip__boat_credits credits_1 ();
 
 endmodule
