@@ -14,7 +14,7 @@ from librelane.steps.step import (
     ViewsUpdate,
     MetricsUpdate,
 )
-from librelane.steps.common_variables import io_layer_variables
+from librelane.steps.common import io_layer_variables
 from librelane.flows import Flow, FlowError
 from librelane.state import DesignFormat, State
 from librelane.common import Path, aggregate_metrics
