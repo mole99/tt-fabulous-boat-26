@@ -89,16 +89,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1794415027,
-        "narHash": "sha256-LmCMYVBfC7Q+PdB4UC4UFLa0DYnDZzfbMdEVrMmX2oo=",
+        "lastModified": 1796217300,
+        "narHash": "sha256-ywT8JYynVUZbFRkGlpikT0VArbMNCOSUrvv2m1FQWQE=",
         "owner": "mole99",
         "repo": "librelane_plugin_fabulous",
-        "rev": "b2306e720cd6d1ae75c85ccf4e99f6fffb038ae5",
+        "rev": "f6d1093e0bc8ba6104d2e64c21816ab92207b21a",
         "type": "github"
       },
       "original": {
         "owner": "mole99",
-        "ref": "1.17.0",
+        "ref": "1.18.2",
         "repo": "librelane_plugin_fabulous",
         "type": "github"
       }
